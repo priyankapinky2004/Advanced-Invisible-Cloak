@@ -410,10 +410,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- **Email**: your.email@example.com
-- **Portfolio**: [yourportfolio.com](https://yourportfolio.com)
+- **GitHub**: [Priyanka Gowda]([text](https://github.com/priyankapinky2004))
+- **LinkedIn**: [My LinkedIn Profile](https://www.linkedin.com/in/priyanka-gowda-4bb0201b4/)
+- **Email**: priyanka.636192@gmail.com
+- **Portfolio**: [My Portfolio](https://priyankapinky2004.github.io/Priyanka-Gowda-Portfolio/)
 
 ---
 
